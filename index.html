@@ -7,6 +7,13 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<nav class ="Hoofdmenu">
+     <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/mijnbestellingen">Mijn Bestellingen</a></li>
+        <li><a href="/contact">Contact</a></li>
+    </ul>
+</nav>
   <header class="site-header">
     <h1>DemoShop</h1>
     <p>Woonaccessoires, snel bij je thuis.</p>
@@ -14,14 +21,18 @@
 
   <main>
     <section class="producten" aria-label="Producten">
-      <article class="product"><div class="foto">🕯️</div><h2>Geurkaars</h2><p>Cederhout, 40 branduren</p><strong>€ 14,95</strong></article>
-      <article class="product"><div class="foto">🪴</div><h2>Plantenpot</h2><p>Keramiek, 15 cm</p><strong>€ 19,95</strong></article>
-      <article class="product"><div class="foto">🛋️</div><h2>Sierkussen</h2><p>Linnen, 45 x 45 cm</p><strong>€ 24,95</strong></article>
-      <article class="product"><div class="foto">💡</div><h2>Tafellamp</h2><p>Mat zwart, warm licht</p><strong>€ 49,95</strong></article>
+      <article class="product"><div class="foto">🕯️</div>
+        <h2>Geurkaars</h2><p>Cederhout, 40 branduren</p><strong>€ 14,95</strong></article>
+      <article class="product"><div class="foto">🪴</div>
+        <h2>Plantenpot</h2><p>Keramiek, 15 cm</p><strong>€ 19,95</strong></article>
+      <article class="product"><div class="foto">🛋️</div>
+        <h2>Sierkussen</h2><p>Linnen, 45 x 45 cm</p><strong>€ 24,95</strong></article>
+      <article class="product"><div class="foto">💡</div>
+        <h2>Tafellamp</h2><p>Mat zwart, warm licht</p><strong>€ 49,95</strong></article>
     </section>
 
     <section class="info">
-      <h2>Ethisch gemaakt in West-Vlaanderen</h2>
+      <h2>Ethisch gemaakt</h2>
       <p>Alle producten van DemoShop worden ethisch gemaakt in kleine ateliers in West-Vlaanderen, België.</p>
     </section>
 
@@ -31,22 +42,42 @@
     </section>
   </main>
 
-  <!-- Chatwidget -->
-  <button id="chat-toggle" aria-label="Chat openen">💬</button>
+  <!-- Chat MET RAG (links/paars) -->
+  <div class="chat-widget chat-met">
+    <button class="chat-toggle" aria-label="Chat met RAG openen">💬</button>
+    <section class="chat-popup verborgen" aria-label="Klantenservice chat met RAG">
+      <header class="chat-kop">
+        <span>Chat met RAG</span>
+        <button class="chat-sluit" aria-label="Chat sluiten">✕</button>
+      </header>
+      <div class="chat-body"></div>
+      <form class="chat-form">
+        <input class="chat-input" type="text" placeholder="Stel je vraag..." autocomplete="off" required>
+        <button type="submit">Verstuur</button>
+      </form>
+    </section>
+  </div>
 
-  <section id="chat-popup" class="verborgen" aria-label="Klantenservice chat">
-    <header class="chat-kop">
-      <span>Klantenservice</span>
-      <button id="chat-sluit" aria-label="Chat sluiten">✕</button>
-    </header>
-    <div id="chat-body"></div>
-    <form id="chat-form">
-      <input id="chat-input" type="text" placeholder="Stel je vraag..." autocomplete="off" required>
-      <button type="submit">Verstuur</button>
-    </form>
-  </section>
+  <!-- Chat ZONDER RAG (rechts/groen) -->
+  <div class="chat-widget chat-zonder">
+    <button class="chat-toggle" aria-label="Chat zonder RAG openen">💬</button>
+    <section class="chat-popup verborgen" aria-label="Klantenservice chat zonder RAG">
+      <header class="chat-kop">
+        <span>Chat zonder RAG</span>
+        <button class="chat-sluit" aria-label="Chat sluiten">✕</button>
+      </header>
+      <div class="chat-body"></div>
+      <form class="chat-form">
+        <input class="chat-input" type="text" placeholder="Stel je vraag..." autocomplete="off" required>
+        <button type="submit">Verstuur</button>
+      </form>
+    </section>
+  </div>
 
+  <!-- reminder: volgorde is belangrijk want elk hestand gebruikt de vorige!!! -->
   <script src="config.js"></script>
+  <script src="gemini.js"></script>
+  <script src="rag.js"></script>
   <script src="script.js"></script>
 </body>
 </html>
