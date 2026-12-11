@@ -1,4 +1,5 @@
-[{
+[
+  {
     "id": "verzending-duur",
     "categorie": "verzending",
     "titel": "Verzendtijd",
@@ -8,7 +9,7 @@
     "id": "verzending-landen",
     "categorie": "verzending",
     "titel": "Verzendlanden",
-    "tekst": "DemoShop levert in België, Nederland, Luxemburg, Frankrijk, Duitsland, Oostenrijk, Spanje en Italië. We leveren momenteel niet buiten de Europese Unie."
+    "tekst": "DemoShop levert enkel in België, Nederland, Luxemburg, Frankrijk, Duitsland, Oostenrijk, Spanje en Italië."
   },
   {
     "id": "verzending-postbedrijf",
@@ -117,5 +118,47 @@
     "categorie": "product",
     "titel": "Voorraad",
     "tekst": "Een artikel dat 'Uitverkocht' is, kan momenteel niet besteld worden. Klik op 'Verwittig mij' bij het artikel en je krijgt een e-mail zodra het opnieuw beschikbaar is."
+  },
+  {
+    "id": "bedrijf-over",
+    "categorie": "klantendienst",
+    "titel": "Over DemoShop",
+    "tekst": "DemoShop is een Belgische webshop voor woonaccessoires. We hebben geen fysieke winkel: je kunt enkel online bestellen."
+  },
+  {
+    "id": "product-assortiment",
+    "categorie": "product",
+    "titel": "Ons assortiment",
+    "tekst": "DemoShop verkoopt vier producten: de geurkaars (14,95 euro), de plantenpot (19,95 euro), het sierkussen (24,95 euro) en de tafellamp (49,95 euro). We verkopen geen andere producten, zoals elektronica of kleding."
+  },
+  {
+    "id": "product-geurkaars",
+    "categorie": "product",
+    "titel": "Geurkaars",
+    "tekst": "De geurkaars heeft een geur van cederhout en brandt ongeveer 40 uur. Ze is gemaakt van sojawas, zit in een glazen potje en weegt 180 gram. Ze kost 14,95 euro."
+  },
+  {
+    "id": "product-plantenpot",
+    "categorie": "product",
+    "titel": "Plantenpot",
+    "tekst": "De plantenpot is van keramiek, mat wit en heeft een doorsnede van 15 cm. Er zit geen gat in de bodem, dus plaats er best een kleinere pot in. Hij kost 19,95 euro."
+  },
+  {
+    "id": "product-sierkussen",
+    "categorie": "product",
+    "titel": "Sierkussen",
+    "tekst": "Het sierkussen is 45 x 45 cm en heeft een hoes van linnen met een ritssluiting. De vulling zit erbij. De hoes is wasbaar op 30 graden. Het kussen kost 24,95 euro."
+  },
+  {
+    "id": "product-tafellamp",
+    "categorie": "product",
+    "titel": "Tafellamp",
+    "tekst": "De tafellamp is mat zwart en geeft warm licht. Ze is 38 cm hoog en heeft een snoer van 1,5 meter met een aan/uit-schakelaar. Een ledlamp is inbegrepen. Ze kost 49,95 euro."
+  },
+  {
+    "id": "product-herkomst",
+    "categorie": "product",
+    "titel": "Herkomst en ethiek",
+    "tekst": "Alle producten van DemoShop worden ethisch gemaakt in kleine ateliers in West-Vlaanderen, België."
   }
 ]
