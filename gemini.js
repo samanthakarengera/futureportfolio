@@ -1,4 +1,4 @@
-const MODEL = "gemini-3.5-flash"; 
+const MODEL = "gemini-3.5-flash-lite";
 const API_BASIS = "https://generativelanguage.googleapis.com/v1beta/";
 const MAX_POGINGEN = 3; // aantal keer proberen als het model overbelast is (503)
 
